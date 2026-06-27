@@ -14,7 +14,7 @@ export const initDB = async () => {
         email VARCHAR(30) UNIQUE NOT NULL,
         phone INT NOT NULL,
         age INT NOT NULL,
-        password VARCHAR(20) NOT NULL,
+        password TEXT NOT NULL,
         is_active BOOLEAN DEFAULT true,
 
         created_at TIMESTAMP DEFAULT NOW(),
